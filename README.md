@@ -22,19 +22,6 @@
 
 ---
 
-## ⚡ Quick Stats Overview
-
-<div align="center">
-  <a href="https://github.com/abhinavsinha107">
-    <img src="https://github-readme-stats.vercel.app/api?username=abhinavsinha107&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Abhinav Sinha's GitHub Stats" height="180em"/>
-  </a>
-  <a href="https://github.com/abhinavsinha107">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhinavsinha107&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top Languages" height="180em"/>
-  </a>
-</div>
-
----
-
 ## 🛠️ Technology Ecosystem
 
 I enjoy diving into various technologies to pick the right tools for the job. Here's a glimpse into my tech stack:
